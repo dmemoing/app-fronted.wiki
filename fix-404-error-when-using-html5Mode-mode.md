@@ -1,7 +1,7 @@
 When using $locationProvider.html5Mode(true), the site will not allow pasting of urls. 
 Without #, the url looks much nicer, but it also requires server side rewrites.
 here is apache example:
-'''
+```
 <VirtualHost *:80>
 	#ServerName www.example.com
 	ServerAdmin webmaster@localhost
@@ -20,4 +20,4 @@ here is apache example:
 		RewriteRule ^ index.html [L]
 	</Directory>
 </VirtualHost>
-'''
+```
