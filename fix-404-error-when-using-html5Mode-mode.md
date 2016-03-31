@@ -21,3 +21,9 @@ here is apache example:
 	</Directory>
 </VirtualHost>
 ```
+
+then, run:
+```
+$ sudo a2enmod rewrite
+$ sudo /etc/init.d/apache2 restart
+```
